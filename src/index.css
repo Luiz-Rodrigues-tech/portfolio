@@ -1767,7 +1767,6 @@ footer {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 14px;
-  padding-right: clamp(0px, 8vw, 110px); /* espaço para o mascote */
 }
 .footer-bottom p {
   font-family: var(--font-mono);
@@ -1783,69 +1782,6 @@ footer {
   transition: color var(--fast);
 }
 .footer-top:hover { color: var(--accent); }
-
-/* ============================
-   MASCOTE
-   ============================ */
-.castor {
-  display: block;
-  width: 100%;
-  height: auto;
-  overflow: visible;
-}
-.castor__shadow { fill: #000; }
-.castor__dots circle { fill: var(--accent); }
-.castor__zzz text {
-  fill: var(--accent);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 400;
-}
-
-.mascot-dock {
-  position: fixed;
-  right: clamp(10px, 2vw, 28px);
-  bottom: clamp(8px, 1.6vw, 20px);
-  z-index: 80;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  pointer-events: none;
-}
-.mascot-dock__button {
-  width: clamp(84px, 8.5vw, 124px);
-  padding: 0;
-  background: none;
-  border: none;
-  border-radius: 24px;
-  cursor: pointer;
-  pointer-events: auto;
-  -webkit-tap-highlight-color: transparent;
-}
-.mascot-dock__bubble {
-  padding: 10px 16px;
-  background: var(--card-solid);
-  border: 1px solid var(--border);
-  border-radius: 18px 18px 4px 18px;
-  box-shadow: 0 14px 34px var(--shadow-soft);
-  font-size: 0.95rem;
-  font-weight: 500;
-  white-space: nowrap;
-  transform-origin: 100% 100%;
-  visibility: hidden;
-}
-
-.mascote-page__grid {
-  display: grid;
-  grid-template-columns: minmax(280px, 460px) minmax(0, 1fr);
-  align-items: center;
-  gap: 48px;
-}
-.mascote-page__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
 
 /* ============================
    RESPONSIVO
@@ -1950,8 +1886,7 @@ footer {
   .contato-form { padding: 26px 20px; }
   .footer-cta { padding: 72px 0 60px; }
   .footer-inner { grid-template-columns: 1fr; gap: 36px; }
-  .footer-bottom__row { justify-content: flex-start; text-align: left; padding-right: 96px; }
-  .mascote-page__grid { grid-template-columns: 1fr; }
+  .footer-bottom__row { justify-content: center; text-align: center; }
 }
 
 /* O WhatsApp continua no menu e no contato; no celular estreito o header precisa do espaço */

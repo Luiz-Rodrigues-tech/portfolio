@@ -13,7 +13,6 @@ import ProjetosPage from './pages/ProjetosPage'
 import ServicosPage from './pages/ServicosPage'
 import ContatoPage from './pages/ContatoPage'
 import NotFoundPage from './pages/NotFoundPage'
-import MascotePage from './pages/MascotePage'
 
 function HomePage() {
   return (
@@ -33,7 +32,6 @@ const routes = [
   { path: '/projetos', element: <ProjetosPage /> },
   { path: '/servicos', element: <ServicosPage /> },
   { path: '/contato', element: <ContatoPage /> },
-  ...(import.meta.env.DEV ? [{ path: '/mascote', element: <MascotePage /> }] : []),
   { path: '*', element: <NotFoundPage /> },
 ]
 

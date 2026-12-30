@@ -18,10 +18,6 @@ const translations = {
       themeToLight: 'Mudar para o tema claro',
       themeToDark: 'Mudar para o tema escuro',
     },
-    mascot: {
-      hello: 'Oi! 👋',
-      label: 'Castor mascote: clique para interagir',
-    },
     meta: {
       home: 'Luiz Henrique | Desenvolvedor Full-Stack',
       sobre: 'Sobre | Luiz Henrique',
@@ -284,10 +280,6 @@ const translations = {
       themeToLight: 'Switch to light theme',
       themeToDark: 'Switch to dark theme',
     },
-    mascot: {
-      hello: 'Hi! 👋',
-      label: 'Beaver mascot: click to interact',
-    },
     meta: {
       home: 'Luiz Henrique | Full-Stack Developer',
       sobre: 'About | Luiz Henrique',
@@ -549,10 +541,6 @@ const translations = {
       backToTop: 'Volver arriba',
       themeToLight: 'Cambiar al tema claro',
       themeToDark: 'Cambiar al tema oscuro',
-    },
-    mascot: {
-      hello: '¡Hola! 👋',
-      label: 'Castor mascota: haz clic para interactuar',
     },
     meta: {
       home: 'Luiz Henrique | Desarrollador Full-Stack',
